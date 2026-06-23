@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Data & checkpoints (do not commit raw data or training outputs)
+data/*
+!data/README.md
+PreprocessedData/
+runs/
+experiment0/
+checkpoints/
+*.pickle
+
+# Ignore .pth elsewhere, but ship official pretrained weights in pretrained/
+*.pth
+!pretrained/
+!pretrained/*.pth
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

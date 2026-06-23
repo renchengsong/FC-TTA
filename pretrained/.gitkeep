@@ -1,0 +1,2 @@
+# Official cross-dataset checkpoints (PURE / UBFC-rPPG) are bundled here.
+# Training outputs are saved to ./checkpoints/ by default.
